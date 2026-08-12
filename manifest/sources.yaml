@@ -1,0 +1,92 @@
+# Verified skill sources.
+# repository URLs verified via ~/.agents/.skill-lock.json and/or npx skills -l.
+# ref values are exact commit SHAs reviewed/pinned on 2026-08-12 (git ls-remote HEAD).
+# Do not invent SHAs. Prefer commit SHA over branch.
+
+schema_version: 1
+reviewed_on: "2026-08-12"
+
+sources:
+  - id: anthropics-skills
+    type: git
+    repository: https://github.com/anthropics/skills.git
+    npx_package: anthropics/skills
+    ref: f17010c9bb483898c1d9c9f42dde2b3a98889434
+    notes: "Official Anthropic skills. Verified skill names via npx skills add anthropics/skills -l. Paths under skills/<name>."
+
+  - id: anthropics-knowledge-work-plugins
+    type: git
+    repository: https://github.com/anthropics/knowledge-work-plugins.git
+    npx_package: anthropics/knowledge-work-plugins
+    ref: 416f5eff6687d655d696d7710a54ccae15f1d53f
+    notes: "Verified via skill-lock for data-visualization."
+
+  - id: vercel-labs-skills
+    type: git
+    repository: https://github.com/vercel-labs/skills.git
+    npx_package: vercel-labs/skills
+    ref: c6f69c631292444cc541ac6d91e2226b0ff247da
+    notes: "Verified via skill-lock for find-skills."
+
+  - id: vercel-labs-agent-skills
+    type: git
+    repository: https://github.com/vercel-labs/agent-skills.git
+    npx_package: vercel-labs/agent-skills
+    ref: 7c180d9044c9ae2b442b567aad4e42a28dd5ed62
+    notes: "Verified via skill-lock for vercel-react-best-practices (path skills/react-best-practices)."
+
+  - id: vercel-labs-agent-browser
+    type: git
+    repository: https://github.com/vercel-labs/agent-browser.git
+    npx_package: vercel-labs/agent-browser
+    ref: 548b159b30eef119ccf6846c8bc807d0eaa3f6f8
+    notes: "Verified via skill-lock for agent-browser."
+
+  - id: faugustdev-gcc
+    type: git
+    repository: https://github.com/faugustdev/git-context-controller.git
+    npx_package: faugustdev/git-context-controller
+    ref: 80b7fa5627a200bea2487a95b3d3387a618d5083
+    notes: "Verified via skill-lock for gcc."
+
+  - id: juliusbrussee-caveman
+    type: git
+    repository: https://github.com/juliusbrussee/caveman.git
+    npx_package: juliusbrussee/caveman
+    ref: a008ce357e5551952306fbd6a515035cf0967e07
+    notes: "Verified via skill-lock for caveman."
+
+  - id: microsoft-azure-skills
+    type: git
+    repository: https://github.com/microsoft/azure-skills.git
+    npx_package: microsoft/azure-skills
+    ref: 29e3b054a8319147bb969f1fffa7d051cf757d91
+    notes: "Verified via skill-lock for microsoft-foundry."
+
+  - id: dietrichgebert-ponytail
+    type: git
+    repository: https://github.com/dietrichgebert/ponytail.git
+    npx_package: dietrichgebert/ponytail
+    ref: 2ed6c52c9d7e5e56942508591085fd45dea277d3
+    notes: "Verified via skill-lock for ponytail family."
+
+  - id: leonxlnx-taste-skill
+    type: git
+    repository: https://github.com/leonxlnx/taste-skill.git
+    npx_package: leonxlnx/taste-skill
+    ref: e988add20dab0fa97d7a76781c48961c8184288e
+    notes: "Verified via skill-lock for high-end-visual-design (path skills/soft-skill)."
+
+  - id: mattpocock-skills
+    type: git
+    repository: https://github.com/mattpocock/skills.git
+    npx_package: mattpocock/skills
+    ref: 84fdeffd12f2ee307994d1eb6feb48173b6e0502
+    notes: "Verified via skill-lock for grill-me, grill-with-docs, improve-codebase-architecture."
+
+  - id: google-labs-stitch-skills
+    type: git
+    repository: https://github.com/google-labs-code/stitch-skills.git
+    npx_package: google-labs-code/stitch-skills
+    ref: 535b0889a46868c9b08f8a7f7084db3c1958a2b6
+    notes: "Verified via skill-lock for Stitch skill suite."

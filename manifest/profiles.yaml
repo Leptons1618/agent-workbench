@@ -1,0 +1,104 @@
+schema_version: 1
+
+profiles:
+  core:
+    description: Essential engineering skills for most machines
+    skills:
+      - find-skills
+      - ponytail
+      - ponytail-review
+      - ponytail-audit
+      - grill-me
+      - grill-with-docs
+      - improve-codebase-architecture
+      - doc-coauthoring
+      - workbench-project-safety
+
+  frontend:
+    description: Frontend, React, and UI implementation
+    extends:
+      - core
+    skills:
+      - frontend-design
+      - high-end-visual-design
+      - vercel-react-best-practices
+      - shadcn-ui
+      - agent-browser
+      - web-artifacts-builder
+
+  backend:
+    description: Backend / data / API-adjacent skills
+    extends:
+      - core
+    skills:
+      - data-visualization
+
+  design:
+    description: Stitch, DESIGN.md, and visual design workflows
+    extends:
+      - core
+    skills:
+      - taste-design
+      - design-md
+      - enhance-prompt
+      - frontend-design
+      - high-end-visual-design
+      - stitch-code-to-design
+      - stitch-extract-design-md
+      - stitch-extract-static-html
+      - stitch-generate-design
+      - stitch-manage-design-system
+      - stitch-upload-to-stitch
+      - stitch-react-components
+      - stitch-loop
+      - theme-factory
+      - brand-guidelines
+
+  stitch:
+    description: Full Google Stitch skill suite
+    extends:
+      - design
+    skills:
+      - stitch-react-native
+      - react-vite-dashboard
+      - remotion
+      - shadcn-ui
+
+  ai:
+    description: AI platform / agent skills with verified sources
+    extends:
+      - core
+    skills:
+      - microsoft-foundry
+      - claude-api
+      - mcp-builder
+
+  creative:
+    description: Optional Anthropic creative artifact skills
+    skills:
+      - algorithmic-art
+      - canvas-design
+      - theme-factory
+      - brand-guidelines
+      - web-artifacts-builder
+
+  optional-comms:
+    description: Optional communication / memory helpers
+    skills:
+      - caveman
+      - gcc
+      - ponytail-help
+      - ponytail-debt
+      - ponytail-gain
+
+  full:
+    description: All enabled verified skills
+    extends:
+      - core
+      - frontend
+      - backend
+      - design
+      - stitch
+      - ai
+      - creative
+      - optional-comms

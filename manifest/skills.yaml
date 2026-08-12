@@ -1,0 +1,930 @@
+schema_version: 1
+generated_from: ~/.agents/.skill-lock.json + ~/.agents/skills inventory
+generated_on: 2026-08-12
+skills:
+  - id: find-skills
+    source:
+      type: git
+      id: vercel-labs-skills
+      path: skills/find-skills
+      lock_key: find-skills
+      npx_skill: find-skills
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: false
+    tags:
+      - discovery
+      - skills
+    priority: high
+    dependencies: []
+    lock_hash: 3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d
+    checksum: 2532648f5615be09193c388a8044a0d19cd3fe6e
+    last_verified: 2026-08-12
+    notes: Skills CLI discovery helper.
+  - id: ponytail
+    source:
+      type: git
+      id: dietrichgebert-ponytail
+      path: skills/ponytail
+      lock_key: ponytail
+      npx_skill: ponytail
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: false
+    tags:
+      - simplicity
+      - yagni
+    priority: high
+    dependencies: []
+    lock_hash: cb6e53477eaf04e6daeca22feacb85f9ce20d40c
+    checksum: 637f10ae5339f94da2ec895a4e15355bab0cb703
+    last_verified: 2026-08-12
+    notes: ""
+  - id: ponytail-review
+    source:
+      type: git
+      id: dietrichgebert-ponytail
+      path: skills/ponytail-review
+      lock_key: ponytail-review
+      npx_skill: ponytail-review
+    install:
+      target: user
+      method: npx-skills
+    category: architecture
+    enabled: true
+    optional: false
+    tags:
+      - review
+      - over-engineering
+    priority: high
+    dependencies:
+      - ponytail
+    lock_hash: dc6d9660c4297496a9220de377f6f7df38ab1a53
+    checksum: aac57348aa9d5deb326f9a7f18378c56affca705
+    last_verified: 2026-08-12
+    notes: ""
+  - id: ponytail-audit
+    source:
+      type: git
+      id: dietrichgebert-ponytail
+      path: skills/ponytail-audit
+      lock_key: ponytail-audit
+      npx_skill: ponytail-audit
+    install:
+      target: user
+      method: npx-skills
+    category: architecture
+    enabled: true
+    optional: false
+    tags:
+      - audit
+      - over-engineering
+    priority: high
+    dependencies:
+      - ponytail
+    lock_hash: 19744a9490abb0f5d0f18c6e39e3a3eb50f4daa1
+    checksum: 4f21fe9b1d43b20b7683c78fe0c07ac9d9bc385c
+    last_verified: 2026-08-12
+    notes: ""
+  - id: ponytail-help
+    source:
+      type: git
+      id: dietrichgebert-ponytail
+      path: skills/ponytail-help
+      lock_key: ponytail-help
+      npx_skill: ponytail-help
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: true
+    tags:
+      - ponytail
+      - reference
+    priority: low
+    dependencies:
+      - ponytail
+    lock_hash: b7df7bc32b6e4e8bbde8acb2ef3c97ee7e7638f7
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: ponytail-debt
+    source:
+      type: git
+      id: dietrichgebert-ponytail
+      path: skills/ponytail-debt
+      lock_key: ponytail-debt
+      npx_skill: ponytail-debt
+    install:
+      target: user
+      method: npx-skills
+    category: architecture
+    enabled: true
+    optional: true
+    tags:
+      - ponytail
+      - debt
+    priority: medium
+    dependencies:
+      - ponytail
+    lock_hash: fe9ea82cad2b42a9c244acc275c9091c414ff528
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: ponytail-gain
+    source:
+      type: git
+      id: dietrichgebert-ponytail
+      path: skills/ponytail-gain
+      lock_key: ponytail-gain
+      npx_skill: ponytail-gain
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: true
+    tags:
+      - ponytail
+      - metrics
+    priority: low
+    dependencies:
+      - ponytail
+    lock_hash: 13724e1903f76456164f00ec2a3074848433588f
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: grill-me
+    source:
+      type: git
+      id: mattpocock-skills
+      path: skills/productivity/grill-me
+      lock_key: grill-me
+      npx_skill: grill-me
+    install:
+      target: user
+      method: npx-skills
+    category: architecture
+    enabled: true
+    optional: false
+    tags:
+      - planning
+      - interview
+    priority: high
+    dependencies: []
+    lock_hash: c817f6f36acd483294144694a935a76d3e3eb101
+    checksum: 4cf55197efea02868c20f5b4ff474ae74b292b6f
+    last_verified: 2026-08-12
+    notes: Overlaps with grill-with-docs; prefer grill-with-docs when ADRs needed.
+  - id: grill-with-docs
+    source:
+      type: git
+      id: mattpocock-skills
+      path: skills/engineering/grill-with-docs
+      lock_key: grill-with-docs
+      npx_skill: grill-with-docs
+    install:
+      target: user
+      method: npx-skills
+    category: architecture
+    enabled: true
+    optional: false
+    tags:
+      - planning
+      - adr
+    priority: high
+    dependencies: []
+    lock_hash: 5fdcdeedf2d0c73b3ecb1da0a464dd885590f8d6
+    checksum: 8c5017160e6f7d27cdced5fcba5d93e2aa9efd08
+    last_verified: 2026-08-12
+    notes: ""
+  - id: improve-codebase-architecture
+    source:
+      type: git
+      id: mattpocock-skills
+      path: skills/engineering/improve-codebase-architecture
+      lock_key: improve-codebase-architecture
+      npx_skill: improve-codebase-architecture
+    install:
+      target: user
+      method: npx-skills
+    category: architecture
+    enabled: true
+    optional: false
+    tags:
+      - architecture
+      - refactoring
+    priority: high
+    dependencies: []
+    lock_hash: 6a971d1f5b109ac817e18c0f0419c2a32d60f26a
+    checksum: 32af984c888e0d28b4d8ca2b54d47b35255a8341
+    last_verified: 2026-08-12
+    notes: ""
+  - id: caveman
+    source:
+      type: git
+      id: juliusbrussee-caveman
+      path: caveman
+      lock_key: caveman
+      npx_skill: caveman
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: true
+    tags:
+      - communication
+      - tokens
+    priority: low
+    dependencies: []
+    lock_hash: 825e13085d1515fe67881b2123f3bf9b34c26154
+    checksum: ""
+    last_verified: 2026-04-22
+    notes: Optional compressed communication mode.
+  - id: gcc
+    source:
+      type: git
+      id: faugustdev-gcc
+      path: .
+      lock_key: gcc
+      npx_skill: gcc
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: true
+    tags:
+      - memory
+      - git
+    priority: medium
+    dependencies: []
+    lock_hash: a8a18cfa71fbd716aed2523761d6c04cdb226d23
+    checksum: ""
+    last_verified: 2026-04-21
+    notes: ""
+  - id: doc-coauthoring
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/doc-coauthoring
+      lock_key: doc-coauthoring
+      npx_skill: doc-coauthoring
+    install:
+      target: user
+      method: npx-skills
+    category: core
+    enabled: true
+    optional: true
+    tags:
+      - docs
+    priority: medium
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: frontend-design
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/frontend-design
+      lock_key: frontend-design
+      npx_skill: frontend-design
+    install:
+      target: user
+      method: npx-skills
+    category: frontend
+    enabled: true
+    optional: false
+    tags:
+      - frontend
+      - ui
+    priority: high
+    dependencies: []
+    lock_hash: 0d5b74a14bdf3ebcd64f352d06376a2ef05ed296
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: Overlaps thematically with high-end-visual-design.
+  - id: high-end-visual-design
+    source:
+      type: git
+      id: leonxlnx-taste-skill
+      path: skills/soft-skill
+      lock_key: high-end-visual-design
+      npx_skill: high-end-visual-design
+    install:
+      target: user
+      method: npx-skills
+    category: frontend
+    enabled: true
+    optional: false
+    tags:
+      - frontend
+      - visual-design
+    priority: high
+    dependencies: []
+    lock_hash: 1b5943432ddd1b980206968c529a323cc992dbec
+    checksum: ""
+    last_verified: 2026-07-17
+    notes: Lock skillPath is skills/soft-skill; installed folder name is high-end-visual-design.
+  - id: vercel-react-best-practices
+    source:
+      type: git
+      id: vercel-labs-agent-skills
+      path: skills/react-best-practices
+      lock_key: vercel-react-best-practices
+      npx_skill: vercel-react-best-practices
+    install:
+      target: user
+      method: npx-skills
+    category: frontend
+    enabled: true
+    optional: false
+    tags:
+      - react
+      - performance
+    priority: high
+    dependencies: []
+    lock_hash: 343db72180d05814949fef7d46be96b5c6ee86b3
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: shadcn-ui
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-build/skills/shadcn-ui
+      lock_key: shadcn-ui
+      npx_skill: shadcn-ui
+    install:
+      target: user
+      method: npx-skills
+    category: frontend
+    enabled: true
+    optional: true
+    tags:
+      - react
+      - shadcn
+    priority: medium
+    dependencies: []
+    lock_hash: 0fee40b691811cc4d3a252fc399c4dee2994cd66
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: agent-browser
+    source:
+      type: git
+      id: vercel-labs-agent-browser
+      path: skills/agent-browser
+      lock_key: agent-browser
+      npx_skill: agent-browser
+    install:
+      target: user
+      method: npx-skills
+    category: testing
+    enabled: true
+    optional: true
+    tags:
+      - browser
+      - e2e
+    priority: medium
+    dependencies: []
+    lock_hash: 037e8078db4b20b4aa25c04f21c6de7d335ec449
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: taste-design
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-utilities/skills/taste-design
+      lock_key: taste-design
+      npx_skill: taste-design
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - design-system
+    priority: high
+    dependencies: []
+    lock_hash: 9b0d4827e32e8688348fa131a4aedcb9ac34ff0d
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: Stitch DESIGN.md generator; overlaps conceptually with high-end-visual-design.
+  - id: design-md
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-utilities/skills/design-md
+      lock_key: design-md
+      npx_skill: design-md
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - design-system
+    priority: high
+    dependencies: []
+    lock_hash: 0a84781f35accede7cf373a4129d93bfb7651930
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: Overlaps with taste-design / stitch-extract-design-md.
+  - id: enhance-prompt
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-utilities/skills/enhance-prompt
+      lock_key: enhance-prompt
+      npx_skill: enhance-prompt
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - prompts
+    priority: medium
+    dependencies: []
+    lock_hash: ee608061b9209907f5f296670483884c5eb20827
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-loop
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-utilities/skills/stitch-loop
+      lock_key: stitch-loop
+      npx_skill: stitch-loop
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: true
+    tags:
+      - stitch
+      - workflow
+    priority: medium
+    dependencies: []
+    lock_hash: 439a760b3c37eaa925fa994728f05b7618d99f8c
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-code-to-design
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-design/skills/code-to-design
+      lock_key: "stitch::code-to-design"
+      npx_skill: "stitch::code-to-design"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - migration
+    priority: high
+    dependencies:
+      - stitch-extract-static-html
+      - stitch-extract-design-md
+      - stitch-upload-to-stitch
+    lock_hash: b450218e6a4efa67fc7426f82bffc0d379f9aed5
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Lock key uses stitch:: prefix; installed directory uses hyphen."
+  - id: stitch-extract-design-md
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-design/skills/extract-design-md
+      lock_key: "stitch::extract-design-md"
+      npx_skill: "stitch::extract-design-md"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - design-system
+    priority: high
+    dependencies: []
+    lock_hash: ea8fc30873dc0c5f1069b029aac1ecf2fd30036d
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-extract-static-html
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-design/skills/extract-static-html
+      lock_key: "stitch::extract-static-html"
+      npx_skill: "stitch::extract-static-html"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - html
+    priority: high
+    dependencies: []
+    lock_hash: 18d135b37eae9ae4cc8f2e1530afe682209696d0
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-generate-design
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-design/skills/generate-design
+      lock_key: "stitch::generate-design"
+      npx_skill: "stitch::generate-design"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - generate
+    priority: high
+    dependencies: []
+    lock_hash: 3662e9fef29629d44a42bc176b8e762cb20966ad
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-manage-design-system
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-design/skills/manage-design-system
+      lock_key: "stitch::manage-design-system"
+      npx_skill: "stitch::manage-design-system"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - design-system
+    priority: medium
+    dependencies: []
+    lock_hash: 739b7b13eb18f6f80c41daf24e9c3bc966dc50de
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-upload-to-stitch
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-design/skills/upload-to-stitch
+      lock_key: "stitch::upload-to-stitch"
+      npx_skill: "stitch::upload-to-stitch"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - upload
+    priority: high
+    dependencies: []
+    lock_hash: 0392a48db076c7c36b9b24eaff4525fc95ab1996
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-react-components
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-build/skills/react-components
+      lock_key: "stitch::react-components"
+      npx_skill: "stitch::react-components"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: false
+    tags:
+      - stitch
+      - react
+    priority: high
+    dependencies: []
+    lock_hash: bb29a6c338cec4e2da42201badbd801785b6cabb
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: stitch-react-native
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-build/skills/react-native
+      lock_key: "stitch::react-native"
+      npx_skill: "stitch::react-native"
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: true
+    tags:
+      - stitch
+      - react-native
+    priority: medium
+    dependencies: []
+    lock_hash: 556f4212baacd08474f9e5973275dd09fb2703ef
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: react-vite-dashboard
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-build/skills/react-vite-dashboard
+      lock_key: react-vite-dashboard
+      npx_skill: react-vite-dashboard
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: true
+    tags:
+      - stitch
+      - dashboard
+    priority: medium
+    dependencies: []
+    lock_hash: d1c54acf1159b98e89cb71648b66f19f3864b838
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: remotion
+    source:
+      type: git
+      id: google-labs-stitch-skills
+      path: plugins/stitch-build/skills/remotion
+      lock_key: remotion
+      npx_skill: remotion
+    install:
+      target: user
+      method: npx-skills
+    category: stitch
+    enabled: true
+    optional: true
+    tags:
+      - stitch
+      - video
+    priority: low
+    dependencies: []
+    lock_hash: 568c182eeeb83586a4830db89d0294b4b422fb8b
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: ""
+  - id: microsoft-foundry
+    source:
+      type: git
+      id: microsoft-azure-skills
+      path: .github/plugins/azure-skills/skills/microsoft-foundry
+      lock_key: microsoft-foundry
+      npx_skill: microsoft-foundry
+    install:
+      target: user
+      method: npx-skills
+    category: ai
+    enabled: true
+    optional: true
+    tags:
+      - azure
+      - agents
+      - foundry
+    priority: medium
+    dependencies: []
+    lock_hash: 94c0e87cf2f392391132d36dc75f5fdd4fbfe80b
+    checksum: ""
+    last_verified: 2026-06-23
+    notes: Contains nested sub-skills (finetuning, deploy-model variants).
+  - id: claude-api
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/claude-api
+      lock_key: claude-api
+      npx_skill: claude-api
+    install:
+      target: user
+      method: npx-skills
+    category: ai
+    enabled: true
+    optional: true
+    tags:
+      - anthropic
+      - api
+    priority: medium
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: mcp-builder
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/mcp-builder
+      lock_key: mcp-builder
+      npx_skill: mcp-builder
+    install:
+      target: user
+      method: npx-skills
+    category: ai
+    enabled: true
+    optional: true
+    tags:
+      - mcp
+    priority: medium
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: data-visualization
+    source:
+      type: git
+      id: anthropics-knowledge-work-plugins
+      path: data/skills/data-visualization
+      lock_key: data-visualization
+      npx_skill: data-visualization
+    install:
+      target: user
+      method: npx-skills
+    category: backend
+    enabled: true
+    optional: true
+    tags:
+      - python
+      - charts
+    priority: medium
+    dependencies: []
+    lock_hash: cc2b5235344f14558b0da842510e87952cc9063b
+    checksum: ""
+    last_verified: 2026-07-17
+    notes: ""
+  - id: algorithmic-art
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/algorithmic-art
+      lock_key: algorithmic-art
+      npx_skill: algorithmic-art
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: true
+    tags:
+      - creative
+      - p5
+    priority: low
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills add anthropics/skills -l @ pinned SHA."
+  - id: brand-guidelines
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/brand-guidelines
+      lock_key: brand-guidelines
+      npx_skill: brand-guidelines
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: true
+    tags:
+      - brand
+      - anthropic
+    priority: low
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: canvas-design
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/canvas-design
+      lock_key: canvas-design
+      npx_skill: canvas-design
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: true
+    tags:
+      - creative
+    priority: low
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: theme-factory
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/theme-factory
+      lock_key: theme-factory
+      npx_skill: theme-factory
+    install:
+      target: user
+      method: npx-skills
+    category: design
+    enabled: true
+    optional: true
+    tags:
+      - themes
+    priority: low
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: web-artifacts-builder
+    source:
+      type: git
+      id: anthropics-skills
+      path: skills/web-artifacts-builder
+      lock_key: web-artifacts-builder
+      npx_skill: web-artifacts-builder
+    install:
+      target: user
+      method: npx-skills
+    category: frontend
+    enabled: true
+    optional: true
+    tags:
+      - artifacts
+      - react
+    priority: low
+    dependencies: []
+    lock_hash: ""
+    checksum: ""
+    last_verified: 2026-08-12
+    notes: "Verified in anthropics/skills via npx skills -l @ pinned SHA."
+  - id: workbench-project-safety
+    source:
+      type: local
+      path: skills/custom/workbench-project-safety
+    install:
+      target: user
+      method: local
+    category: core
+    enabled: true
+    optional: false
+    tags:
+      - safety
+      - workbench
+    priority: high
+    dependencies: []
+    lock_hash: ""
+    checksum: 7d5ad2ee4489357f56e1aa671fb6912aee07d351
+    last_verified: 2026-08-12
+    notes: Custom workbench skill. Safe to vendor.

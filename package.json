@@ -1,0 +1,14 @@
+{
+  "name": "agent-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal AI software-engineering workbench: curated skills, prompts, workflows",
+  "scripts": {
+    "validate": "python scripts/validate.py",
+    "print-install": "python scripts/print_install.py",
+    "print-install:core": "python scripts/print_install.py --profile core"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

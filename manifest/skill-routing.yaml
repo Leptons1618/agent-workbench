@@ -1,0 +1,171 @@
+# Map common tasks to the smallest relevant skill set.
+# Prefer primary skills first; supporting skills only when needed.
+# Do not load every skill for every task.
+
+schema_version: 1
+
+tasks:
+  repository-discovery:
+    primary:
+      - find-skills
+    supporting:
+      - caveman
+      - gcc
+    notes: "Inspect structure first; use caveman only if user wants compressed output."
+
+  architecture-audit:
+    primary:
+      - improve-codebase-architecture
+      - ponytail-audit
+    supporting:
+      - ponytail-review
+      - grill-me
+    notes: "Audit is read-only unless user asks to refactor."
+
+  architecture-plan:
+    primary:
+      - grill-with-docs
+      - improve-codebase-architecture
+    supporting:
+      - grill-me
+      - ponytail
+
+  architecture-refactor:
+    primary:
+      - improve-codebase-architecture
+      - ponytail
+    supporting:
+      - ponytail-review
+      - ponytail-debt
+
+  over-engineering-review:
+    primary:
+      - ponytail-review
+    supporting:
+      - ponytail-audit
+      - ponytail
+
+  ui-redesign:
+    primary:
+      - frontend-design
+      - high-end-visual-design
+    supporting:
+      - taste-design
+      - vercel-react-best-practices
+
+  frontend-implementation:
+    primary:
+      - frontend-design
+      - vercel-react-best-practices
+    supporting:
+      - shadcn-ui
+      - ponytail
+
+  frontend-performance:
+    primary:
+      - vercel-react-best-practices
+    supporting:
+      - ponytail-review
+      - agent-browser
+
+  current-design-extraction:
+    primary:
+      - stitch-extract-design-md
+    supporting:
+      - design-md
+      - taste-design
+
+  stitch-code-to-design:
+    primary:
+      - stitch-code-to-design
+    supporting:
+      - stitch-extract-static-html
+      - stitch-extract-design-md
+      - stitch-upload-to-stitch
+
+  stitch-redesign:
+    primary:
+      - enhance-prompt
+      - stitch-generate-design
+    supporting:
+      - taste-design
+      - stitch-manage-design-system
+      - high-end-visual-design
+
+  stitch-design-system:
+    primary:
+      - taste-design
+      - stitch-manage-design-system
+    supporting:
+      - design-md
+      - stitch-extract-design-md
+
+  stitch-to-react:
+    primary:
+      - stitch-react-components
+    supporting:
+      - shadcn-ui
+      - vercel-react-best-practices
+      - react-vite-dashboard
+
+  stitch-to-react-native:
+    primary:
+      - stitch-react-native
+    supporting:
+      - taste-design
+
+  browser-verification:
+    primary:
+      - agent-browser
+    supporting: []
+
+  documentation:
+    primary:
+      - doc-coauthoring
+    supporting:
+      - grill-with-docs
+    notes: "doc-coauthoring source is unknown — prefer grill-with-docs until source verified."
+
+  azure-ai-agents:
+    primary:
+      - microsoft-foundry
+    supporting: []
+
+  mcp-server:
+    primary:
+      - mcp-builder
+    supporting: []
+    notes: "mcp-builder source unknown — review locally before trusting."
+
+  data-viz:
+    primary:
+      - data-visualization
+    supporting: []
+
+  skill-discovery:
+    primary:
+      - find-skills
+    supporting: []
+
+  project-bootstrap:
+    primary:
+      - workbench-project-safety
+      - ponytail
+    supporting:
+      - grill-me
+      - find-skills
+
+  production-readiness:
+    primary:
+      - ponytail-audit
+      - vercel-react-best-practices
+    supporting:
+      - agent-browser
+      - ponytail-review
+
+  security-audit:
+    primary:
+      - workbench-project-safety
+    supporting:
+      - ponytail-audit
+    notes: "No dedicated security skill installed; use overlays + careful review."

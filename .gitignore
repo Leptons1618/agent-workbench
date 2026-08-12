@@ -1,0 +1,36 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local test installs
+.awb-skills-test/
+.tmp/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials*.json
+
+# Generated local reports
+audit-report.json
+bootstrap-report.json
+
+# Optional local skill clones (never commit third-party skill trees by default)
+.cache/
+node_modules/
+
+# Agent / local machine state
+.agents/
+skills-lock.json
+.skill-lock.json
